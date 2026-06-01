@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kanban board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+        <nav class="topBar">
+            <div class="left">kanban board</div>
+            <div class="right"><button id="show-overlay-btn">add new task</button></div>
+        </nav>
+
+        <section class="board">
+
+            <div id="To-Do" class="boxes">
+                <div class="heading">
+                    <div class="whichbox">To-Do</div>
+                    <div class="count" id="todoCount"></div>
+                </div>
+
+                <div class="task-box" id="todo">
+                    <!-- <div draggable="true" class="task task-todo" id="todo0">
+                        <h3 class="task-heading">a</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sit, repudiandae!</p>
+                        <button>delete</button>
+                    </div>
+                    <div draggable="true" class="task task-todo" id="todo0">
+                        <h3 class="task-heading">b</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sit, repudiandae!</p>
+                        <button>delete</button>
+                    </div>
+                    <div draggable="true" class="task task-todo" id="todo0">
+                        <h3 class="task-heading">c</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sit, repudiandae!</p>
+                        <button>delete</button>
+                    </div> -->
+                </div>
+            </div>
+
+            <div id="In-Progress" class="boxes">
+                <div class="heading">
+                    <div class="whichbox">In-Progress</div>
+                    <div class="count" id="progressCount"></div>
+                </div>
+
+                <div class="task-box" id="progress">
+                    <!-- <div class="task task-progress" draggable="true">
+                        <h3 class="task-heading">task in progress</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, temporibus!</p>
+                        <button>delete</button>
+                    </div> -->
+                </div>
+            </div>
+
+            <div id="Done" class="boxes">
+                <div class="heading">
+                    <div class="whichbox">Done</div>
+                    <div class="count" id="doneCount"></div>
+                </div>
+
+                <div class="task-box" id="done">
+                    <!-- <div class="task task-done" draggable="true">
+                        <h3 class="task-heading">task in progress</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, temporibus!</p>
+                        <button>delete</button>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+
+        <div class="overlay">
+            <div class="overlay_box">
+                <div class="inputbox">
+                    <input type="text" placeholder="Title" id="overlay_input">
+                </div>
+                <textarea name="" id="overlay_textarea" placeholder="Enter discription"></textarea>
+                <button id="add-task-btn">Add Task</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
